@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Belajar Sambil Bermain - SDGs Pendidikan</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Floating Particles -->
+    <div class="particles">
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+
+    <div class="container">
+      <!-- Home Page -->
+      <div id="home">
+        <div class="logo">
+          <span class="logo-icon">📚</span>
+          <div class="logo-stars">
+            <span>⭐</span>
+            <span>✨</span>
+            <span>💫</span>
+          </div>
+        </div>
+        <h1>Belajar Sambil Bermain!</h1>
+        <p class="subtitle">Ayo belajar berhitung dan mengenal hewan! 🎉</p>
+
+        <div class="game-buttons">
+          <button class="game-btn math" onclick="startMathGame()">
+            <span class="btn-icon">🔢</span>
+            <span class="btn-text">Game Pertambahan</span>
+            <div class="btn-shine"></div>
+          </button>
+          <button class="game-btn animal" onclick="startAnimalGame()">
+            <span class="btn-icon">🐾</span>
+            <span class="btn-text">Tebak Hewan</span>
+            <div class="btn-shine"></div>
+          </button>
+        </div>
+
+        <div class="sdgs-info">
+          <div class="sdgs-icon">🌍</div>
+          <h3>SDGs Goal 4: Pendidikan Berkualitas</h3>
+          <p>Mari belajar bersama untuk masa depan yang lebih baik!</p>
+          <div class="sdgs-decoration">
+            <span>🎓</span>
+            <span>📖</span>
+            <span>✏️</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Math Game -->
+      <div id="mathGame" class="game-page">
+        <div class="game-header">
+          <button class="back-btn" onclick="goHome()"><span>⬅️</span> Kembali</button>
+          <div class="score">
+            <span class="score-label">Skor:</span>
+            <span id="mathScore" class="score-number">0</span>
+            <span class="score-icon">🏆</span>
+          </div>
+        </div>
+
+        <div class="question-box">
+          <div class="question-decoration">🎯</div>
+          <div class="question" id="mathQuestion"></div>
+          <div class="answer-buttons" id="mathAnswers"></div>
+        </div>
+
+        <div class="feedback" id="mathFeedback"></div>
+
+        <div class="confetti-container" id="mathConfetti"></div>
+      </div>
+
+      <!-- Animal Game -->
+      <div id="animalGame" class="game-page">
+        <div class="game-header">
+          <button class="back-btn" onclick="goHome()"><span>⬅️</span> Kembali</button>
+          <div class="score">
+            <span class="score-label">Skor:</span>
+            <span id="animalScore" class="score-number">0</span>
+            <span class="score-icon">🏆</span>
+          </div>
+        </div>
+
+        <div class="animal-box">
+          <div class="animal-stage">
+            <div class="animal-image" id="animalImage"></div>
+          </div>
+          <div class="animal-question">
+            <span class="question-mark">❓</span>
+            Hewan apa ini?
+            <span class="question-mark">❓</span>
+          </div>
+          <div class="animal-options" id="animalOptions"></div>
+        </div>
+
+        <div class="feedback" id="animalFeedback"></div>
+
+        <div class="confetti-container" id="animalConfetti"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
